@@ -1,0 +1,30 @@
+{
+    "name": "aegis-proxy",
+    "version": "0.1.0",
+    "description": "The official Node.js SDK for AegisProxy: The Zero-Trust Firewall for Autonomous Agents",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/philipkofod/aegisproxy-node.git"
+    },
+    "keywords": [
+        "ai",
+        "agents",
+        "security",
+        "firewall",
+        "llm",
+        "proxy",
+        "openai",
+        "anthropic"
+    ],
+    "homepage": "https://aegisproxy.com",
+    "author": "AegisProxy",
+    "license": "MIT",
+    "engines": {
+        "node": ">=16.0.0"
+    },
+    "dependencies": {}
+}
